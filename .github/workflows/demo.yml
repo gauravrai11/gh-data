@@ -39,7 +39,7 @@ jobs:
       - name: Get artifacts
         uses: actions/download-artifact@v4
         with:
-          name: src
+          name: src files
 
       - name: output artifacts
         run: ls
